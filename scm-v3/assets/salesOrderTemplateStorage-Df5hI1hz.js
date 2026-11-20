@@ -1,0 +1,1 @@
+function e(e,t){if(t===`development`||t===`test`)try{localStorage.setItem(`rd_scm_sale_order_template`,JSON.stringify({value:e,expire:null}))}catch{}}export{e as saveSalesOrderTemplate};

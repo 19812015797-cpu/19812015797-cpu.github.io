@@ -1,0 +1,1 @@
+import{It as e,Ut as t,an as n}from"./element-plus-DO9BbXZi.js";import{t as r}from"./PurchaseTaskListView-6dJPUMsg.js";var i=t({__name:`MerchandiserTaskListView`,setup(t){return(t,i)=>(n(),e(r,{kind:`merchandiser`}))}});export{i as default};

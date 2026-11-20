@@ -1,0 +1,1 @@
+import{Lt as e,Rt as t,Ut as n,an as r}from"./element-plus-DO9BbXZi.js";var i=[`src`],a=n({__name:`SwitchSystemContent`,props:{iframeSrc:{}},setup(n){return(a,o)=>n.iframeSrc?(r(),t(`iframe`,{key:0,src:n.iframeSrc,title:`子系统切换`,class:`switch-system-iframe block h-full w-full min-h-0 border-0`},null,8,i)):e(``,!0)}});export{a as default};
