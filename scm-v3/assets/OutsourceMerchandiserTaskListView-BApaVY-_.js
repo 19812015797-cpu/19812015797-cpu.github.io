@@ -1,0 +1,1 @@
+import{Ft as e,Ht as t,in as n}from"./element-plus-Bh678_4L.js";import{t as r}from"./PurchaseTaskListView-Dx5fSSJf.js";var i=t({__name:`OutsourceMerchandiserTaskListView`,setup(t){return(t,i)=>(n(),e(r,{kind:`outsource`}))}});export{i as default};

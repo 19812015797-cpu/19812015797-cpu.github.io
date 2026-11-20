@@ -1,0 +1,1 @@
+export{t as usePermissionStore}from"./permission-B_FGKD9J.js";

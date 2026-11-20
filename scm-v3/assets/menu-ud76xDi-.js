@@ -1,0 +1,1 @@
+export{t as buildDynamicRoutes,n as buildSidebarGroups,r as collectMappableMenus,i as isMenuEnabled,a as isMenuVisible,o as resolveMenuBreadcrumbs,s as toAbsolutePath,c as toRouteName}from"./menu-tZQgW74g.js";

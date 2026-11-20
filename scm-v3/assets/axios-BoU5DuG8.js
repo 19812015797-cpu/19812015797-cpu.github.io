@@ -1,0 +1,1 @@
+export{t as default}from"./axios-BWObJ8qC.js";

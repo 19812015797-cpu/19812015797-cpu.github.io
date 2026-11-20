@@ -1,0 +1,1 @@
+import{r as e,s as t}from"./access-BMYdAjRg.js";function n(t){return e(t,[`public`,`orkbenches`,`panel`])}function r(e,n){return t(e[n])}export{n,r as t};

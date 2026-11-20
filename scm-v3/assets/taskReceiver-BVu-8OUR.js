@@ -1,0 +1,1 @@
+function e({nickname:e,label:t=``}){return e||t.replace(/\s*[（(][^（）()]*(?:@|\bID\s*[:：])[^（）()]*[)）]\s*$/i,``).trim()}export{e as t};

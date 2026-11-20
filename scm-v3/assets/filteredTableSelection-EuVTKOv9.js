@@ -1,0 +1,1 @@
+function e(e){let t=new Set,n=!1;function r(){t=new Set,n=!1}return{capture(n){t=new Set(n.map(e).filter(e=>e!=null).map(String))},captureSelectAll(e){n=e.length>0},consume(i,a=()=>!0){let o=n,s=i.filter(n=>a(n)&&(o||t.has(String(e(n)))));return r(),{rows:s,wasSelectAll:o}},reset:r}}export{e as t};

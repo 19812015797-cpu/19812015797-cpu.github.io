@@ -1,0 +1,1 @@
+function e(e){return!!e.id&&Number(e.status)===1&&(e.can_claim===!0||e.can_claim===1)}function t(e){let t=e,n=t?.response?.data?.data??t?.data;return n&&n.success_count!==void 0&&n.failed_count!==void 0?n:void 0}export{t as n,e as t};

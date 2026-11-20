@@ -1,0 +1,1 @@
+import{Ft as e,Ht as t,in as n}from"./element-plus-Bh678_4L.js";import{t as r}from"./CPControlListView-CNPiOjSi.js";var i=t({__name:`CPCompletedView`,setup(t){return(t,i)=>(n(),e(r,{completed:``}))}});export{i as default};
