@@ -1,0 +1,1 @@
+import{Pt as e,dt as t,yt as n}from"./element-plus-Cja2OiS7.js";import{t as r}from"./OrderLineListView-CeG5VAR0.js";var i=n({__name:`ProcessEvaluationView`,setup(n){return(n,i)=>(e(),t(r,{"review-only":``}))}});export{i as default};
