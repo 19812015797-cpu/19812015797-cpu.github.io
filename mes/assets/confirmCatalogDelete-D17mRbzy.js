@@ -1,0 +1,1 @@
+import{p as e}from"./rd-element-QuC1qpIY.js";var t=`删除后可通过「撤销删除」恢复最近一次删除。`;function n(t,n){return e.confirm({title:t,body:n,type:`danger`,confirmText:`确定`,cancelText:`取消`})}export{n,t};

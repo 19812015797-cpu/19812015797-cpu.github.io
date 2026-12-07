@@ -1,0 +1,1 @@
+import{rt as e}from"./index-BpO-kKkU.js";function t(t){let n=t;return(Number(n?.response?.data?.code??n?.code)===401||[401,403].includes(n?.response?.status??0))&&e().invalidatePermissions(),n?.response?.data?.msg||n?.msg||n?.message||`请求失败，请稍后重试`}function n(e,t){let n=new Set(t);return e.length===t.length&&e.every(e=>n.has(e))}export{n,t};

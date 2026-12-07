@@ -1,0 +1,1 @@
+function e(e){if(e==null)return`未同步`;let[t=``,n=``]=String(e).split(`.`),r=n.replace(/0+$/,``);return t.replace(/\B(?=(\d{3})+(?!\d))/g,`,`)+(r?`.${r}`:``)}function t(t,n){if(t==null)return`未同步`;let r=e(t);return n?n===`CNY`?`¥${r}`:`${n} ${r}`:`${r}（币种未同步）`}function n(e){return e===null?0:Math.max(0,Math.min(100,Number(e)))}export{t as n,n as r,e as t};

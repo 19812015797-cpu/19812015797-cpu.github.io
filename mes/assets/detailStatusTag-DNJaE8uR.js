@@ -1,0 +1,1 @@
+var e={待评审:`warning`,待编程:`warning`,待排产:`warning`,待装刀:`primary`,待调机:`primary`,待首检:`primary`,待重调:`primary`,生产中:`primary`,已暂停:`warning`,已完成:`success`,已取消:`danger`,已排产:`success`,已编程:`success`,已评审:`success`};function t(t){let n=t?.trim()||``;return n?e[n]||(n.startsWith(`已`)?`success`:n.startsWith(`待`)?`warning`:`info`):`info`}export{t};

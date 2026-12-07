@@ -1,0 +1,1 @@
+function e(){return{scheduleMinutes:30,shiftHours:8,allowOverReport:!1,requireInspection:!0}}export{e as t};
