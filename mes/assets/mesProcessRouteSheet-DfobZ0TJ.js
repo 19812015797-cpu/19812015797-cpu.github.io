@@ -1,1 +1,0 @@
-import{rn as e}from"./element-plus-Cja2OiS7.js";import{n as t,r as n}from"./xlsx-DMuPh0oY.js";import"./processRouteData-DL9CJbDC.js";e([]);function r(e,n){let r=t.aoa_to_sheet(n.map(e=>e.map(e=>({t:`s`,v:String(e??``)})))),i=t.book_new();return t.book_append_sheet(i,r,e.slice(0,31)||`Sheet1`),i}function i(e,t,i){n(r(t,i),e)}export{i as downloadWorkbook};
