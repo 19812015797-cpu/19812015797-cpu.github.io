@@ -1,1 +1,0 @@
-import{Pt as e,dt as t,yt as n}from"./element-plus-Cja2OiS7.js";import{t as r}from"./MesWorkOrderDetailView-BQJzxNpe.js";var i=n({__name:`MesProcessReviewView`,setup(n){return(n,i)=>(e(),t(r,{"review-only":``}))}});export{i as default};

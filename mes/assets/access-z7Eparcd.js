@@ -1,0 +1,1 @@
+import{at as e}from"./index-BsiGtPal.js";function t(t,n=!0){let r=t;return n&&(Number(r?.response?.data?.code??r?.code)===401||[401,403].includes(r?.response?.status??0))&&e().invalidatePermissions(),r?.response?.data?.msg||r?.msg||r?.message||`请求失败，请稍后重试`}function n(e,t){let n=new Set(t);return e.length===t.length&&e.every(e=>n.has(e))}export{n,t};
