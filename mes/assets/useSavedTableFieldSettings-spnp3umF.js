@@ -1,0 +1,1 @@
+import{n as e,s as t}from"./DataTable-g1Gd-_9F.js";function n(n,r){return t(n,e(`fields`,r))}export{n as t};

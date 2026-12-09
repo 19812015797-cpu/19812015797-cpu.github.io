@@ -1,0 +1,1 @@
+import{Ft as e,bt as t,ft as n}from"./element-plus-BHTec8Bg.js";import{t as r}from"./MesWorkOrderDetailView-BF_Z6HWD.js";var i=t({__name:`ProductionScheduleDetailView`,setup(t){return(t,i)=>(e(),n(r,{"schedule-only":``}))}});export{i as default};

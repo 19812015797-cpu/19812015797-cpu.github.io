@@ -1,0 +1,1 @@
+import{Ft as e,bt as t,ft as n}from"./element-plus-BHTec8Bg.js";import{t as r}from"./OrderLineListView-KnzlFXTI.js";var i=t({__name:`ProcessEvaluationView`,setup(t){return(t,i)=>(e(),n(r,{"review-only":``}))}});export{i as default};
