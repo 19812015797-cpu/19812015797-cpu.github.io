@@ -1,0 +1,1 @@
+import{Pt as e,dt as t,yt as n}from"./element-plus-Cja2OiS7.js";import{t as r}from"./OrderLineListView-Dk3h6dB1.js";var i=n({__name:`ProductionScheduleView`,setup(n){return(n,i)=>(e(),t(r,{"schedule-only":``}))}});export{i as default};
